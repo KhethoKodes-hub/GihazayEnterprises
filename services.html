@@ -6,17 +6,17 @@
     <title>Our Services - Gihazay Enterprises</title>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-        <link rel="icon" type="image/png" href="assets/GihazayLogo.png">
+    <link rel="icon" type="image/png" href="assets/GihazayLogo.png">
 
     <style>
         :root {
-            --primary-color: #2c3e50;
-            --secondary-color: #3498db;
-            --accent-color: #e74c3c;
-            --dark-color: #1a252f;
-            --light-color: #ecf0f1;
-            --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            --gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --primary-color: #1a5276; /* Deep blue */
+            --secondary-color: #27ae60; /* Green */
+            --accent-color: #2980b9; /* Light blue */
+            --dark-color: #154360; /* Dark blue */
+            --light-color: #e8f8f5; /* Light green/blue */
+            --gradient-primary: linear-gradient(135deg, #2980b9 0%, #27ae60 100%); /* Blue to green */
+            --gradient-secondary: linear-gradient(135deg, #27ae60 0%, #2980b9 100%); /* Green to blue */
         }
 
         * {
@@ -34,14 +34,14 @@
 
         /* Navigation */
         .navbar {
-            background: rgba(44, 62, 80, 0.95);
+            background: rgba(26, 82, 118, 0.95);
             backdrop-filter: blur(10px);
             transition: all 0.3s ease;
             box-shadow: 0 2px 20px rgba(0,0,0,0.1);
         }
 
         .navbar.scrolled {
-            background: rgba(44, 62, 80, 1);
+            background: rgba(26, 82, 118, 1);
             box-shadow: 0 2px 30px rgba(0,0,0,0.2);
         }
 
@@ -84,29 +84,23 @@
         }
 
         .navbar-nav .nav-link:hover {
-            color: #3498db !important;
+            color: #27ae60 !important;
             transform: translateY(-2px);
         }
 
-        /* Hero Section */
+        /* Hero Section - FIXED PADDING */
         .services-hero {
             height: 50vh;
-            background: var(--gradient-primary);
+            background: linear-gradient(rgba(26, 82, 118, 0.8), rgba(26, 82, 118, 0.8)), 
+                        url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
             display: flex;
             align-items: center;
             color: white;
             position: relative;
             overflow: hidden;
-        }
-
-        .services-hero::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><radialGradient id="a" cx="50%" cy="50%"><stop offset="0%" stop-color="%23ffffff" stop-opacity="0.1"/><stop offset="100%" stop-color="%23ffffff" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="200" r="150" fill="url(%23a)"/><circle cx="800" cy="300" r="100" fill="url(%23a)"/><circle cx="600" cy="700" r="120" fill="url(%23a)"/></svg>');
+            padding-top: 80px; /* Added padding to prevent navbar cropping */
         }
 
         .services-hero-content {
@@ -118,11 +112,13 @@
             font-size: 3.5rem;
             font-weight: bold;
             margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
         }
 
         .services-hero-subtitle {
             font-size: 1.2rem;
             opacity: 0.9;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
         }
 
         /* Section Styles */
@@ -154,7 +150,10 @@
         /* Service Category Section */
         .category-section {
             padding: 60px 0;
-            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            background: linear-gradient(rgba(232, 248, 245, 0.9), rgba(209, 242, 235, 0.9)), 
+                        url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
         }
 
         .category-header {
@@ -263,16 +262,51 @@
         }
 
         .client-tag {
-            background: rgba(52, 152, 219, 0.1);
+            background: rgba(39, 174, 96, 0.1);
             color: var(--secondary-color);
             padding: 4px 10px;
             border-radius: 20px;
             font-size: 0.8rem;
         }
 
+        /* Laundry Services Section */
+        .laundry-section {
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), 
+                        url('https://images.unsplash.com/photo-1621905252507-b35492cc74b4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Engineering Services Section */
+        .engineering-section {
+            background: linear-gradient(rgba(232, 248, 245, 0.9), rgba(209, 242, 235, 0.9)), 
+                        url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Specialized Services Section */
+        .specialized-section {
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), 
+                        url('https://images.unsplash.com/photo-1581094794323-c8112a89af12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Additional Services Section */
+        .additional-section {
+            background: linear-gradient(rgba(232, 248, 245, 0.9), rgba(209, 242, 235, 0.9)), 
+                        url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
         /* CTA Section */
         .cta-section {
-            background: var(--primary-color);
+            background: linear-gradient(rgba(26, 82, 118, 0.9), rgba(26, 82, 118, 0.9)), 
+                        url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
             color: white;
             padding: 80px 0;
             text-align: center;
@@ -282,6 +316,7 @@
             font-size: 2.5rem;
             font-weight: bold;
             margin-bottom: 20px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
         }
 
         .cta-description {
@@ -289,6 +324,7 @@
             max-width: 700px;
             margin: 0 auto 30px;
             opacity: 0.9;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
         }
 
         .cta-btn {
@@ -322,7 +358,7 @@
             font-size: 1.5rem;
             font-weight: bold;
             margin-bottom: 20px;
-            color: #3498db;
+            color: var(--secondary-color);
         }
 
         .footer-link {
@@ -334,7 +370,7 @@
         }
 
         .footer-link:hover {
-            color: #3498db;
+            color: var(--secondary-color);
             padding-left: 5px;
         }
 
@@ -359,6 +395,11 @@
 
         /* Responsive Design */
         @media (max-width: 768px) {
+            .services-hero {
+                padding-top: 70px; /* Adjusted for mobile */
+                height: 45vh; /* Slightly reduced height for mobile */
+            }
+            
             .services-hero-title {
                 font-size: 2.5rem;
             }
@@ -409,8 +450,9 @@
     <!-- Navigation -->
     <nav class="navbar navbar-expand-lg fixed-top">
         <div class="container">
-            <a class="navbar-brand" href="index.html">            <a class="navbar-brand" href="#">  <img src="assets/Gihazaynewlogo2.png" alt="Logo" width="80" height="80" class="d-inline-block align-text-top">
-</a>
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/Gihazaynewlogo2.png" alt="Logo" width="80" height="80" class="d-inline-block align-text-top">
+            </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -437,7 +479,7 @@
     <section class="services-hero">
         <div class="container services-hero-content">
             <h1 class="services-hero-title">Our Services</h1>
-            <p class="services-hero-subtitle">Comprehensive solutions across multiple industries with a focus on quality and community empowerment</p>
+            <p class="services-hero-subtitle">Comprehensive cleaning and maintenance solutions across multiple industries with a focus on quality and community empowerment</p>
         </div>
     </section>
 
@@ -523,7 +565,7 @@
     </section>
 
     <!-- Laundry Services Section -->
-    <section class="services-section">
+    <section class="services-section laundry-section">
         <div class="container">
             <div class="category-header">
                 <div class="category-icon">
@@ -559,7 +601,7 @@
     </section>
 
     <!-- Engineering Services Section -->
-    <section class="category-section">
+    <section class="category-section engineering-section">
         <div class="container">
             <div class="category-header">
                 <div class="category-icon">
@@ -618,7 +660,7 @@
     </section>
 
     <!-- Specialized Services Section -->
-    <section class="services-section">
+    <section class="services-section specialized-section">
         <div class="container">
             <div class="category-header">
                 <div class="category-icon">
@@ -677,7 +719,7 @@
     </section>
 
     <!-- Additional Services Section -->
-    <section class="category-section">
+    <section class="category-section additional-section">
         <div class="container">
             <div class="category-header">
                 <div class="category-icon">
@@ -735,9 +777,9 @@
                         B-BBEE Accredited | SARS Compliant
                     </p>
                     <div class="mt-3">
-                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/gihazay.gihazay?rdid=XAaG8a3utyQ2eZit&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1GG2AckHEs%2F" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <!--<a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>-->
                     </div>
                 </div>
                 <div class="col-lg-2 col-md-6 mb-4">
@@ -857,7 +899,4 @@
         // Listen for scroll events
         window.addEventListener('scroll', animateOnScroll);
         // Trigger once on load
-        window.addEventListener('load', animateOnScroll);
-    </script>
-</body>
-</html>
+       

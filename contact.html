@@ -6,17 +6,17 @@
     <title>Contact Us - Gihazay Enterprises</title>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-        <link rel="icon" type="image/png" href="assets/GihazayLogo.png">
+    <link rel="icon" type="image/png" href="assets/GihazayLogo.png">
 
     <style>
         :root {
-            --primary-color: #2c3e50;
-            --secondary-color: #3498db;
-            --accent-color: #e74c3c;
-            --dark-color: #1a252f;
-            --light-color: #ecf0f1;
-            --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            --gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --primary-color: #1a5276; /* Deep blue */
+            --secondary-color: #27ae60; /* Green */
+            --accent-color: #2980b9; /* Light blue */
+            --dark-color: #154360; /* Dark blue */
+            --light-color: #e8f8f5; /* Light green/blue */
+            --gradient-primary: linear-gradient(135deg, #2980b9 0%, #27ae60 100%); /* Blue to green */
+            --gradient-secondary: linear-gradient(135deg, #27ae60 0%, #2980b9 100%); /* Green to blue */
         }
 
         * {
@@ -34,14 +34,14 @@
 
         /* Navigation */
         .navbar {
-            background: rgba(44, 62, 80, 0.95);
+            background: rgba(26, 82, 118, 0.95);
             backdrop-filter: blur(10px);
             transition: all 0.3s ease;
             box-shadow: 0 2px 20px rgba(0,0,0,0.1);
         }
 
         .navbar.scrolled {
-            background: rgba(44, 62, 80, 1);
+            background: rgba(26, 82, 118, 1);
             box-shadow: 0 2px 30px rgba(0,0,0,0.2);
         }
 
@@ -84,11 +84,11 @@
         }
 
         .navbar-nav .nav-link:hover {
-            color: #3498db !important;
+            color: #27ae60 !important;
             transform: translateY(-2px);
         }
 
-        /* Hero Section */
+        /* Hero Section - FIXED PADDING */
         .contact-hero {
             height: 40vh;
             background: var(--gradient-primary);
@@ -97,6 +97,7 @@
             color: white;
             position: relative;
             overflow: hidden;
+            padding-top: 80px; /* Added padding to prevent navbar cropping */
         }
 
         .contact-hero::before {
@@ -205,7 +206,7 @@
 
         /* Contact Form */
         .form-section {
-            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            background: linear-gradient(135deg, #e8f8f5 0%, #d1f2eb 100%);
             padding: 80px 0;
         }
 
@@ -234,7 +235,7 @@
 
         .form-control:focus {
             border-color: var(--secondary-color);
-            box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+            box-shadow: 0 0 0 0.2rem rgba(39, 174, 96, 0.25);
         }
 
         .form-label {
@@ -332,7 +333,7 @@
             font-size: 1.5rem;
             font-weight: bold;
             margin-bottom: 20px;
-            color: #3498db;
+            color: var(--secondary-color);
         }
 
         .footer-link {
@@ -344,7 +345,7 @@
         }
 
         .footer-link:hover {
-            color: #3498db;
+            color: var(--secondary-color);
             padding-left: 5px;
         }
 
@@ -369,6 +370,11 @@
 
         /* Responsive Design */
         @media (max-width: 768px) {
+            .contact-hero {
+                padding-top: 70px; /* Adjusted for mobile */
+                height: 35vh; /* Slightly reduced height for mobile */
+            }
+            
             .contact-hero-title {
                 font-size: 2.5rem;
             }
@@ -419,8 +425,9 @@
     <!-- Navigation -->
     <nav class="navbar navbar-expand-lg fixed-top">
         <div class="container">
-            <a class="navbar-brand" href="index.html">            <a class="navbar-brand" href="#">  <img src="assets/Gihazaynewlogo2.png" alt="Logo" width="80" height="80" class="d-inline-block align-text-top">
-</a>
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/Gihazaynewlogo2.png" alt="Logo" width="80" height="80" class="d-inline-block align-text-top">
+            </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -604,6 +611,19 @@
                         </div>
                     </div>
                 </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="director-card">
+                        <div class="director-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 class="director-name">Hendrika Witbooi</h3>
+                        <p class="director-role">Director</p>
+                        <!--div class="director-contact">
+                            <p><i class="fas fa-map-marker-alt"></i> House No. 7159, Postdene, Postmasburg, 8420</p>
+                            <p><i class="fas fa-phone"></i> 063 495 1904</p>
+                        </div>-->
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -619,9 +639,9 @@
                         B-BBEE Accredited | SARS Compliant
                     </p>
                     <div class="mt-3">
-                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/gihazay.gihazay?rdid=XAaG8a3utyQ2eZit&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1GG2AckHEs%2F" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <!--<a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>-->
                     </div>
                 </div>
                 <div class="col-lg-2 col-md-6 mb-4">

@@ -6,17 +6,17 @@
     <title>About Us - Gihazay Enterprises</title>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-        <link rel="icon" type="image/png" href="assets/GihazayLogo.png">
+    <link rel="icon" type="image/png" href="assets/GihazayLogo.png">
 
     <style>
         :root {
-            --primary-color: #2c3e50;
-            --secondary-color: #3498db;
-            --accent-color: #e74c3c;
-            --dark-color: #1a252f;
-            --light-color: #ecf0f1;
-            --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            --gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --primary-color: #1a5276; /* Deep blue */
+            --secondary-color: #27ae60; /* Green */
+            --accent-color: #2980b9; /* Light blue */
+            --dark-color: #154360; /* Dark blue */
+            --light-color: #e8f8f5; /* Light green/blue */
+            --gradient-primary: linear-gradient(135deg, #2980b9 0%, #27ae60 100%); /* Blue to green */
+            --gradient-secondary: linear-gradient(135deg, #27ae60 0%, #2980b9 100%); /* Green to blue */
         }
 
         * {
@@ -34,14 +34,14 @@
 
         /* Navigation */
         .navbar {
-            background: rgba(44, 62, 80, 0.95);
+            background: rgba(26, 82, 118, 0.95);
             backdrop-filter: blur(10px);
             transition: all 0.3s ease;
             box-shadow: 0 2px 20px rgba(0,0,0,0.1);
         }
 
         .navbar.scrolled {
-            background: rgba(44, 62, 80, 1);
+            background: rgba(26, 82, 118, 1);
             box-shadow: 0 2px 30px rgba(0,0,0,0.2);
         }
 
@@ -84,29 +84,22 @@
         }
 
         .navbar-nav .nav-link:hover {
-            color: #3498db !important;
+            color: #27ae60 !important;
             transform: translateY(-2px);
         }
 
         /* Hero Section */
         .about-hero {
             height: 60vh;
-            background: var(--gradient-primary);
+            background: linear-gradient(rgba(26, 82, 118, 0.8), rgba(26, 82, 118, 0.8)), 
+                        url('./assets/hero2.png');
+            background-size: cover;
+            background-position: center;
             display: flex;
             align-items: center;
             color: white;
             position: relative;
             overflow: hidden;
-        }
-
-        .about-hero::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><defs><radialGradient id="a" cx="50%" cy="50%"><stop offset="0%" stop-color="%23ffffff" stop-opacity="0.1"/><stop offset="100%" stop-color="%23ffffff" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="200" r="150" fill="url(%23a)"/><circle cx="800" cy="300" r="100" fill="url(%23a)"/><circle cx="600" cy="700" r="120" fill="url(%23a)"/></svg>');
         }
 
         .about-hero-content {
@@ -118,11 +111,13 @@
             font-size: 3.5rem;
             font-weight: bold;
             margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
         }
 
         .about-hero-subtitle {
             font-size: 1.2rem;
             opacity: 0.9;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
         }
 
         /* Section Styles */
@@ -193,7 +188,10 @@
 
         /* Story Section */
         .story-section {
-            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            background: linear-gradient(rgba(232, 248, 245, 0.9), rgba(209, 242, 235, 0.9)), 
+                        url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
             padding: 80px 0;
         }
 
@@ -214,6 +212,10 @@
         /* Team Section */
         .team-section {
             padding: 80px 0;
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), 
+                        url('https://images.unsplash.com/photo-1577962917302-cd874c4e31d2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1932&q=80');
+            background-size: cover;
+            background-position: center;
         }
 
         .team-card {
@@ -268,7 +270,10 @@
 
         /* Values Section */
         .values-section {
-            background: var(--primary-color);
+            background: linear-gradient(rgba(26, 82, 118, 0.9), rgba(26, 82, 118, 0.9)), 
+                        url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
             color: white;
             padding: 80px 0;
         }
@@ -316,7 +321,7 @@
             font-size: 1.5rem;
             font-weight: bold;
             margin-bottom: 20px;
-            color: #3498db;
+            color: var(--secondary-color);
         }
 
         .footer-link {
@@ -328,7 +333,7 @@
         }
 
         .footer-link:hover {
-            color: #3498db;
+            color: var(--secondary-color);
             padding-left: 5px;
         }
 
@@ -399,8 +404,9 @@
     <!-- Navigation -->
     <nav class="navbar navbar-expand-lg fixed-top">
         <div class="container">
-            <a class="navbar-brand" href="index.html">            <a class="navbar-brand" href="#">  <img src="assets/Gihazaynewlogo2.png" alt="Logo" width="80" height="80" class="d-inline-block align-text-top">
-</a>
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/Gihazaynewlogo2.png" alt="Logo" width="80" height="80" class="d-inline-block align-text-top">
+            </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -427,7 +433,7 @@
     <section class="about-hero">
         <div class="container about-hero-content">
             <h1 class="about-hero-title">About Gihazay Enterprises</h1>
-            <p class="about-hero-subtitle">Empowering Communities Through Quality Services</p>
+            <p class="about-hero-subtitle">Empowering Communities Through Quality Cleaning Services</p>
         </div>
     </section>
 
@@ -443,7 +449,7 @@
                         </div>
                         <h3 class="vm-title">Our Vision</h3>
                         <p class="vm-description">
-                            To ensure that our company's employees are fully trained and highly skilled in delivering the best service. By creating a desirable work environment and not setting limitations on what and how we do. Ensuring quality and more than the expected value to those entrusting us with their needs.
+                            To ensure that our company's employees are fully trained and highly skilled in delivering the best cleaning service. By creating a desirable work environment and not setting limitations on what and how we do. Ensuring quality and more than the expected value to those entrusting us with their cleaning needs.
                         </p>
                     </div>
                 </div>
@@ -454,7 +460,7 @@
                         </div>
                         <h3 class="vm-title">Our Mission</h3>
                         <p class="vm-description">
-                            Creation of employment within our local youth sector. Ensuring a safe working environment by delivering the best quality work to our clientele. Providing services in various sectors such as in the construction, mining and hospitality industry, also our local and governmental sector.
+                            Creation of employment within our local youth sector. Ensuring a safe working environment by delivering the best quality cleaning work to our clientele. Providing cleaning services in various sectors such as in the construction, mining and hospitality industry, also our local and governmental sector.
                         </p>
                     </div>
                 </div>
@@ -476,10 +482,10 @@
                             Staying in a rural area, most young people do not have many expectations and fail to see or create life-sustaining opportunities. The founders chose to be the driving force of changing and helping others to also reach their destiny.
                         </p>
                         <p>
-                            The company had only been registered recently, yet had been providing employment and services to our local community and surrounding areas for the past two years. We are focusing on <span class="highlight">empowering young women, people with disabilities and youngsters</span> coming from disadvantaged homes.
+                            The company had only been registered recently, yet had been providing employment and cleaning services to our local community and surrounding areas for the past two years. We are focusing on <span class="highlight">empowering young women, people with disabilities and youngsters</span> coming from disadvantaged homes.
                         </p>
                         <p>
-                            We teach life skills and practice community development programs that will ensure provision and stability to households and families. We wish to enter partnerships and collaborate with various sectors to ensure a long-term relationship meeting our obligation in terms of Social and Labour law by providing quality services, skills development and community upliftment.
+                            We teach life skills and practice community development programs that will ensure provision and stability to households and families. We wish to enter partnerships and collaborate with various sectors to ensure a long-term relationship meeting our obligation in terms of Social and Labour law by providing quality cleaning services, skills development and community upliftment.
                         </p>
                     </div>
                 </div>
@@ -487,7 +493,7 @@
         </div>
     </section>
 
-    <!-- Team Section 
+    <!-- Team Section -->
     <section class="team-section">
         <div class="container">
             <h2 class="section-title">Our Directors</h2>
@@ -498,7 +504,7 @@
                             <i class="fas fa-user"></i>
                         </div>
                         <div class="team-info">
-                            <h3 class="team-name">Ms Gibranne Ri-Zaan Ellerd</h3>
+                            <h3 class="team-name">Gibranne Ri-Zaan Ellerd</h3>
                             <p class="team-role">Director</p>
                             <div class="team-contact">
                                 <p><i class="fas fa-map-marker-alt"></i> 7 French Avenue, 62 Hout Street, Airfield, Postmasburg, 8420</p>
@@ -513,7 +519,7 @@
                             <i class="fas fa-user"></i>
                         </div>
                         <div class="team-info">
-                            <h3 class="team-name">Ms Phillicity Joe-ann Roman</h3>
+                            <h3 class="team-name">Phillicity Joe-ann Roman</h3>
                             <p class="team-role">Director</p>
                             <div class="team-contact">
                                 <p><i class="fas fa-map-marker-alt"></i> House No. 7159, Postdene, Postmasburg, 8420</p>
@@ -522,9 +528,25 @@
                         </div>
                     </div>
                 </div>
+                 <div class="row">
+                <div class="col-lg-6 col-md-6">
+                    <div class="team-card">
+                        <div class="team-img">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="team-info">
+                            <h3 class="team-name">Hendrika Witbooi</h3>
+                            <p class="team-role">Director</p>
+                            <!--<div class="team-contact">
+                                <p><i class="fas fa-map-marker-alt"></i> 7 French Avenue, 62 Hout Street, Airfield, Postmasburg, 8420</p>
+                                <p><i class="fas fa-phone"></i> 078 918 7533 / 060 490 8052</p>
+                            </div>-->
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-    </section>-->
+    </section>
 
     <!-- Values Section -->
     <section class="values-section">
@@ -538,7 +560,7 @@
                         </div>
                         <h3 class="value-title">Community Empowerment</h3>
                         <p class="value-description">
-                            We are committed to creating opportunities and empowering local communities through skills development and employment.
+                            We are committed to creating opportunities and empowering local communities through skills development and employment in the cleaning industry.
                         </p>
                     </div>
                 </div>
@@ -549,7 +571,7 @@
                         </div>
                         <h3 class="value-title">Quality Service</h3>
                         <p class="value-description">
-                            We deliver exceptional quality in all our services, exceeding client expectations and building long-term relationships.
+                            We deliver exceptional quality in all our cleaning services, exceeding client expectations and building long-term relationships.
                         </p>
                     </div>
                 </div>
@@ -560,7 +582,7 @@
                         </div>
                         <h3 class="value-title">Social Responsibility</h3>
                         <p class="value-description">
-                            We focus on empowering young women, people with disabilities, and youth from disadvantaged backgrounds.
+                            We focus on empowering young women, people with disabilities, and youth from disadvantaged backgrounds through cleaning industry opportunities.
                         </p>
                     </div>
                 </div>
@@ -571,7 +593,7 @@
                         </div>
                         <h3 class="value-title">Partnership & Collaboration</h3>
                         <p class="value-description">
-                            We believe in building strong partnerships with various sectors to create sustainable community development.
+                            We believe in building strong partnerships with various sectors to create sustainable community development through cleaning services.
                         </p>
                     </div>
                 </div>
@@ -590,9 +612,9 @@
                         B-BBEE Accredited | SARS Compliant
                     </p>
                     <div class="mt-3">
-                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/gihazay.gihazay?rdid=XAaG8a3utyQ2eZit&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1GG2AckHEs%2F" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <!--<a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>-->
                     </div>
                 </div>
                 <div class="col-lg-2 col-md-6 mb-4">
@@ -716,8 +738,3 @@
     </script>
 </body>
 </html>
-
-
-
-
-
